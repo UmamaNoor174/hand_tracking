@@ -54,5 +54,4 @@ python hand_tracking.py
 This project serves as a building block for advanced AI research in the Department of Information Technology. It contributes to the broader development of Student Behaviour Monitoring Systems, where gesture analysis is used to identify specific actions.
 
 👤 **Developer**
-
 Umama Noor
